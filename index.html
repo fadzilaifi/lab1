@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Scoops for a Cause - Charity Ice Cream Event</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-ice-cream"></i>
+                    <span>Sweet Scoops</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#flavors">Flavors</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                    <li><a href="#donate" class="btn-donate">Donate Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Sweet Treats for a Sweet Cause</h1>
+            <p>Join us in making a difference, one scoop at a time! Every ice cream purchase supports local families in need.</p>
+            <div class="hero-buttons">
+                <a href="#flavors" class="btn btn-primary">Order Ice Cream</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="2500">0</span>
+                    <span class="stat-label">Raised ($)</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="150">0</span>
+                    <span class="stat-label">Scoops Sold</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="25">0</span>
+                    <span class="stat-label">Families Helped</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="ice-cream-visual">
+                <i class="fas fa-ice-cream"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Our Mission</h2>
+                <p>Making the world sweeter, one scoop at a time</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Spreading Joy & Hope</h3>
+                    <p>Our charity ice cream event brings together the community to support families facing hardship. Every delicious scoop you enjoy directly contributes to providing essential resources like food, clothing, and educational supplies to those who need it most.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>100% of proceeds go to charity</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <span>Community-driven initiative</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Transparent fund allocation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="charity-visual">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ice Cream Flavors Section -->
+    <section id="flavors" class="flavors">
+        <div class="container">
+            <div class="section-header">
+                <h2>Delicious Flavors</h2>
+                <p>Choose your favorite and support a great cause</p>
+            </div>
+            <div class="flavors-grid">
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍓</div>
+                    <h3>Strawberry Bliss</h3>
+                    <p>Fresh strawberries with creamy vanilla base</p>
+                    <div class="price">$5.00</div>
+                    <button class="btn btn-flavor" data-flavor="Strawberry Bliss" data-price="5.00">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍫</div>
+                    <h3>Chocolate Dream</h3>
+                    <p>Rich chocolate with chocolate chips</p>
+                    <div class="price">$5.00</div>
+                    <button class="btn btn-flavor" data-flavor="Chocolate Dream" data-price="5.00">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍦</div>
+                    <h3>Vanilla Classic</h3>
+                    <p>Timeless vanilla with natural extracts</p>
+                    <div class="price">$4.50</div>
+                    <button class="btn btn-flavor" data-flavor="Vanilla Classic" data-price="4.50">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🥭</div>
+                    <h3>Mango Tropical</h3>
+                    <p>Exotic mango with coconut flakes</p>
+                    <div class="price">$5.50</div>
+                    <button class="btn btn-flavor" data-flavor="Mango Tropical" data-price="5.50">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍪</div>
+                    <h3>Cookies & Cream</h3>
+                    <p>Crushed cookies in vanilla ice cream</p>
+                    <div class="price">$5.50</div>
+                    <button class="btn btn-flavor" data-flavor="Cookies & Cream" data-price="5.50">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍒</div>
+                    <h3>Cherry Delight</h3>
+                    <p>Sweet cherries with almond undertones</p>
+                    <div class="price">$5.00</div>
+                    <button class="btn btn-flavor" data-flavor="Cherry Delight" data-price="5.00">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Your Impact</h2>
+                <p>See how your purchase makes a difference</p>
+            </div>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Meals Provided</h3>
+                    <p>Every $5 purchase provides 2 nutritious meals for a family in need</p>
+                </div>
+                <div class="impact-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>School Supplies</h3>
+                    <p>$20 in ice cream sales funds a complete school supply kit for one child</p>
+                </div>
+                <div class="impact-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Housing Support</h3>
+                    <p>$50 contributes to emergency housing assistance for struggling families</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <div id="cart" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button id="close-cart" class="close-cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0.00</span></strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Donation Section -->
+    <section id="donate" class="donate">
+        <div class="container">
+            <div class="section-header">
+                <h2>Make an Additional Donation</h2>
+                <p>Want to contribute more? Every dollar helps!</p>
+            </div>
+            <div class="donation-options">
+                <div class="donation-amounts">
+                    <button class="donation-btn" data-amount="10">$10</button>
+                    <button class="donation-btn" data-amount="25">$25</button>
+                    <button class="donation-btn" data-amount="50">$50</button>
+                    <button class="donation-btn" data-amount="100">$100</button>
+                </div>
+                <div class="custom-donation">
+                    <input type="number" id="custom-amount" placeholder="Enter custom amount" min="1">
+                    <button class="btn btn-primary" id="donate-custom">Donate</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet Scoops for a Cause</h3>
+                    <p>Making the world sweeter, one scoop at a time. Join our mission to support families in need through the joy of ice cream.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> info@sweetscoops.charity</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sweet Scoops for a Cause. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Toggle Button -->
+    <button id="cart-toggle" class="cart-toggle">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count" class="cart-count">0</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
